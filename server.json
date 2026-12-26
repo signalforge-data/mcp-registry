@@ -1,0 +1,72 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.signalforge-data/domain-first-multi-ats-hiring-intent",
+  "title": "Domain-First Multi-ATS Hiring Intent & New Jobs Engine",
+  "description": "Normalize company domains into ATS jobs, new-job deltas, tech-stack and hiring-intent tags.",
+  "version": "0.1.4",
+  "websiteUrl": "https://apify.com/signalforge-hq/domain-first-multi-ats-hiring-intent",
+  "icons": [
+    {
+      "src": "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/KLERDWPphVWIiFcC6-actor-cMGfeysl0OvrBh7eu-R6q2qdqUSu-signalforge_logo.jpg",
+      "mimeType": "image/jpeg"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=signalforge-hq/domain-first-multi-ats-hiring-intent",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Your Apify API token as a Bearer token (console.apify.com > Settings > API & Integrations). Actor runs bill to your Apify account.",
+          "isRequired": true,
+          "isSecret": true,
+          "value": "Bearer {apify_token}",
+          "variables": {
+            "apify_token": {
+              "description": "Apify API token",
+              "isRequired": true,
+              "isSecret": true
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
